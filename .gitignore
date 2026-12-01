@@ -1,0 +1,20 @@
+# Secrets
+backend/.env
+*.env.local
+!.env.example
+
+# Builds
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.tools/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
